@@ -1,0 +1,4 @@
+﻿1. Go to DockerFile Folder
+2. docker build -t dockerdemoimage1 .
+3. Create container : docker run -d -p 8080:8080 -p 8081:8081 --name dockerdemoinstance1 dockerdemoimage1
+4. Here 8080 is external port for physical machine and 27 is internal port 
